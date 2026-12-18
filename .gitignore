@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+
+kokoro312/
+kokoro-env/
+__pycache__/
+
+outputs/videos
+outputs/audio/
+outputs/scripts/
+
+*.log
+.DS_Store
