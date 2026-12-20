@@ -16,7 +16,7 @@ desktop.ini
 *~
 
 # Environment Variables & Secrets
-.env
+#.env
 .env.local
 .env.*.local
 *.pem
@@ -41,3 +41,10 @@ dist/
 # *.pyc
 # venv/
 # .venv/
+
+
+# Local Python environments
+kokoro312/
+kokoro-env/
+venv/
+
